@@ -32,7 +32,9 @@ def index_documents():
         embeddings=embeddings,
         ids=ids
     )
-    
+
+index_documents()
+
 def search_documents(query):
     query_embedding = model.encode([query]).tolist()
     
