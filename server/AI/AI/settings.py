@@ -118,4 +118,4 @@ USE_TZ = True
 
 STATIC_URL = 'static/'
 
-GEMINI_API_KEY="AIzaSyD5yhONPqlDgvZ5EVmdARiwvCkfU8Kgqxk"
+GEMINI_API_KEY="AIzaSyD8mcUf9lMplcZL27Edxsj90mBwypbXA3g"
